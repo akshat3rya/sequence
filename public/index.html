@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header>
+    <h1>Today</h1>
+
+    <!-- AUTH AREA -->
+    <div id="authArea">
+      <div class="g_id_signin"></div>
+    </div>
+
+    <!-- LOG BUTTON (hidden until login) -->
+    <button id="addBtn" class="hidden">+ Log</button>
+  </header>
+
+  <main id="timeline"></main>
+
+  <!-- Add Block Modal -->
+  <div id="modal" class="hidden">
+    <div class="modal-content">
+      <h2>Add Block</h2>
+
+      <label>
+        End Time
+        <input type="time" id="endTime" step="900">
+      </label>
+
+      <label>
+        Category
+        <select id="category">
+          <option value="work">Work</option>
+          <option value="study">Study</option>
+          <option value="rest">Rest</option>
+          <option value="personal">Personal</option>
+        </select>
+      </label>
+
+      <div class="actions">
+        <button id="saveBtn">Save</button>
+        <button id="cancelBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS: ORDER MATTERS -->
+  <script src="https://accounts.google.com/gsi/client"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
